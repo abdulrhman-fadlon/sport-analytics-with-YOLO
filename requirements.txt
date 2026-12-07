@@ -1,0 +1,7 @@
+insightface
+onnxruntime
+hsemotion-onnx
+mediapipe
+ultralytics
+opencv-python
+numpy
